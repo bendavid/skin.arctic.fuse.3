@@ -15,6 +15,7 @@
                         <value>true</value>
                     </rule>
                 </rules>
+                <!-- Hub_ClickActions supplies the onclick element, so the hub variable needs only the command. -->
                 <value name="launcher">
                     <datafile>generator/data/setup/launcher.xml</datafile>
                 </value>

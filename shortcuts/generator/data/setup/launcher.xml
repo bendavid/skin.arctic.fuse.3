@@ -1,4 +1,5 @@
 <contents>
+    <!-- A saved window target would open an empty folder. Check for scripts first in hubs and submenus. -->
     <template>{launcher}</template>
     <!-- Compare only prefixes so script arguments cannot be parsed as rule operators. -->
     <rules name="launcher">

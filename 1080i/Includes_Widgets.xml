@@ -152,6 +152,7 @@
     </include>
 
     <!-- Run custom submenu shortcuts from either the widget row or a combined category selector. -->
+    <!-- These items bypass onclick_path.xml. Read the saved script action from the path property. -->
     <variable name="Widget_Submenu_Action">
         <value condition="String.StartsWith(ListItem.Property(path),script://)">RunScript(script.skinvariables,run_executebuiltin=special://skin/shortcuts/builtins/skinvariables-launch-script.json,use_rules=True,path=$INFO[ListItem.Property(path)])</value>
         <value condition="String.StartsWith(ListItem.Property(path),RunScript) | String.StartsWith(ListItem.Property(path),RunAddon)">$INFO[ListItem.Property(path)]</value>
