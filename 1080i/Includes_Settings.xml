@@ -638,6 +638,7 @@
                 <include content="Object_ContentDynamic" condition="$EXP[Exp_Settings_JellyConHistory]">
                     <param name="limit">10</param>
                     <param name="browse">never</param>
+                    <!-- item_type completes Jellyfin's encoded filter. JellyCon uses media_type to set Kodi's content type. -->
                     <param name="content">$VAR[Path_Settings_JellyConWatched,,$PARAM[item_type]&amp;media_type=$PARAM[media_type]]</param>
                 </include>
                 <include content="Object_ContentDynamic" condition="!$EXP[Exp_Settings_JellyConHistory]">

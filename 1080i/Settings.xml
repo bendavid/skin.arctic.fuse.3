@@ -39,6 +39,7 @@
                                 <param name="category">Statistics</param>
                                 <param name="label">$LOCALIZE[31251]</param>
                                 <param name="onclick">ActivateWindow(videos)</param>
+                                <!-- The recent items query cannot count rewatches. Keep Statistics when TMDb Helper supplies monthly totals. -->
                                 <visible>!$EXP[Exp_Settings_JellyConHistory] | Integer.IsGreater(Container(8505).NumItems,0)</visible>
                                 <onright>8506</onright>
                             </include>
@@ -364,6 +365,7 @@
                                 <bottom>-10</bottom>
                                 <itemgap>-60</itemgap>
                                 <orientation>vertical</orientation>
+                                <!-- JellyCon reports only the latest play per item, so group recent items by type. -->
                                 <include content="Settings_Statistics_WatchedOn" condition="$EXP[Exp_Settings_JellyConHistory]">
                                     <param name="id">8501</param>
                                     <param name="onup">8501</param>
