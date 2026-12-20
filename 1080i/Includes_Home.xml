@@ -20,6 +20,7 @@
     </variable>
     <!-- Home keeps the widget-first default focus of a hub that is not in the menu -->
     <expression name="Exp_Hub_Enabled_Home">false</expression>
+    <!-- Home reads its shortcut from skin settings at runtime, so it must mirror the script checks in launcher.xml. -->
     <variable name="Hub_Shortcut_home">
         <value condition="String.StartsWith(Skin.String(HomeSwitcher.Home.Shortcut.Path),script://)">RunScript(script.skinvariables,run_executebuiltin=special://skin/shortcuts/builtins/skinvariables-launch-script.json,use_rules=True,path=$INFO[Skin.String(HomeSwitcher.Home.Shortcut.Path)])</value>
         <value condition="String.StartsWith(Skin.String(HomeSwitcher.Home.Shortcut.Path),RunScript) | String.StartsWith(Skin.String(HomeSwitcher.Home.Shortcut.Path),RunAddon)">$INFO[Skin.String(HomeSwitcher.Home.Shortcut.Path)]</value>
