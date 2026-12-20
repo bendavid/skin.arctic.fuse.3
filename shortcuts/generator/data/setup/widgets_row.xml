@@ -55,6 +55,7 @@
     <value name="launcher">
         <datafile>generator/data/setup/launcher.xml</datafile>
     </value>
+    <!-- Leave the path empty for scripts so Kodi does not try to browse them on each widget refresh. -->
     <rules name="widget_path">
         <rule>
             <condition>{launcher:.1}!=</condition>
@@ -205,6 +206,7 @@
         </rule>
     </rules>
     <value name="widget_detailed">False</value>
+    <!-- Walls take an include name. Rows need the corresponding include element. -->
     <rules name="widget_content_include">
         <rule>
             <condition>{launcher:.1}!=</condition>
@@ -225,6 +227,7 @@
             <value><![CDATA[<include>{widget_content_include}</include>]]></value>
         </rule>
     </rules>
+    <!-- Clicking the selector bypasses the tile's onclick, so it needs the same launch action. -->
     <rules name="widget_selector_action">
         <rule>
             <condition>{launcher:.1}!=</condition>

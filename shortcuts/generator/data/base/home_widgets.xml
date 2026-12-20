@@ -28,6 +28,7 @@
             <value name="window_id">1109</value>
         </list>
     </lists>
+    <!-- Script add-ons have no directory to list, so rows and walls share one static item per shortcut. -->
     <items>
         <item>
             <items menu="{item}">
